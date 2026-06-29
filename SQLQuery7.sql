@@ -1,0 +1,3 @@
+SELECT *
+FROM Student
+ORDER BY Age ASC;
